@@ -99,7 +99,11 @@ margins in X = 2.026/2.026/2.005/2.005 (expect 2.000)   spread = 0.50 px   PASS
 - **场景矩阵**：官网顶栏 A、工作台导航 B、启动页 B/E、小程序导航栏 C、头像 C、名片 A、信纸 D/E、空间导视 C/D、活动背景板 F、礼品物料 F 等共 12 条。
 - **误用 8 条**：改比例、变形、换色、加效果、低对比、二次组合、裁切、旋转。
 
-## 7. 已知边界
+## 7. 可复现性
+
+在全新 clone（`git clone` 到空目录）里依次执行 `node src/build.mjs`、`node figma/build.mjs`、`node tests/verify.mjs`、`python tools/measure_circle.py`，全部 EXIT=0，且 `git status` 只剩 `docs/manifest.json` 的 `generatedAt` 时间戳一处差异（其余文件逐字节一致）。仓库已加 `.gitattributes`（`* text=auto eol=lf`）避免换行符造成假差异。
+
+## 8. 已知边界
 
 - Figma 页面为"规范展示页"（300% 比例，1X = 24 px）；置入实际版面请按 1X = 8 px 缩放实例。
 - Figma 文件托管在交付账号的 Drafts 中（文件名「2706 会员空间平台 · 标志组合规范」），仓库内提供可一键重建的插件源码与整页截图。
