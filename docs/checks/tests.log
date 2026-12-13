@@ -1,0 +1,82 @@
+﻿== node tests/verify.mjs ==
+PASS  存在 logo_A_fullcolor.svg
+PASS  logo_A_fullcolor.svg 以 <svg 开头
+PASS  logo_A_fullcolor.svg 无 [object Object]
+PASS  logo_A_fullcolor.svg 无 undefined
+PASS  logo_A_fullcolor.svg 含 viewBox
+PASS  logo_A_fullcolor.svg viewBox 可解析 (20×8)
+PASS  logo_A_fullcolor.svg 使用主色 #0F2E33
+PASS  存在 logo_B_fullcolor.svg
+PASS  logo_B_fullcolor.svg 以 <svg 开头
+PASS  logo_B_fullcolor.svg 无 [object Object]
+PASS  logo_B_fullcolor.svg 无 undefined
+PASS  logo_B_fullcolor.svg 含 viewBox
+PASS  logo_B_fullcolor.svg viewBox 可解析 (10×14.5)
+PASS  logo_B_fullcolor.svg 使用主色 #0F2E33
+PASS  存在 logo_C_fullcolor.svg
+PASS  logo_C_fullcolor.svg 以 <svg 开头
+PASS  logo_C_fullcolor.svg 无 [object Object]
+PASS  logo_C_fullcolor.svg 无 undefined
+PASS  logo_C_fullcolor.svg 含 viewBox
+PASS  logo_C_fullcolor.svg viewBox 可解析 (8×8)
+PASS  logo_C_fullcolor.svg 使用主色 #0F2E33
+PASS  存在 logo_D_fullcolor.svg
+PASS  logo_D_fullcolor.svg 以 <svg 开头
+PASS  logo_D_fullcolor.svg 无 [object Object]
+PASS  logo_D_fullcolor.svg 无 undefined
+PASS  logo_D_fullcolor.svg 含 viewBox
+PASS  logo_D_fullcolor.svg viewBox 可解析 (10×2.5)
+PASS  logo_D_fullcolor.svg 使用主色 #0F2E33
+PASS  存在 logo_E_fullcolor.svg
+PASS  logo_E_fullcolor.svg 以 <svg 开头
+PASS  logo_E_fullcolor.svg 无 [object Object]
+PASS  logo_E_fullcolor.svg 无 undefined
+PASS  logo_E_fullcolor.svg 含 viewBox
+PASS  logo_E_fullcolor.svg viewBox 可解析 (20×8)
+PASS  logo_E_fullcolor.svg 使用主色 #0F2E33
+PASS  存在 logo_F_fullcolor.svg
+PASS  logo_F_fullcolor.svg 以 <svg 开头
+PASS  logo_F_fullcolor.svg 无 [object Object]
+PASS  logo_F_fullcolor.svg 无 undefined
+PASS  logo_F_fullcolor.svg 含 viewBox
+PASS  logo_F_fullcolor.svg viewBox 可解析 (20×8)
+PASS  logo_F_fullcolor.svg 使用主色 #0F2E33
+PASS  combos.json 恰有 6 个组合（实际 6）
+PASS  组合代码 A–F 齐全
+PASS  A 图形↔字标 = 2X（gapMark=2）
+PASS  C 为纯图形（无字号/单图形排版）
+PASS  含图形的横/竖版组合，图形↔字标间距统一为 2X
+PASS  场景数 12 ≥ 10
+PASS  每个场景均含 primary 与 secondary
+PASS  首选/备选均为合法组合代码
+PASS  每个场景均写明首选理由与备选理由
+PASS  首选/备选组合对 ≥ 8 种组合（实际 9 对）
+PASS  至少一个场景以纯图形 C 为首选（头像/导视）
+PASS  X = 8 px（unit.X）
+PASS  令牌：图形外接圆半径 4X
+PASS  令牌：圆形容器 12X / 留白 2X
+PASS  颜色均为 6 位 HEX
+PASS  图形外接圆半径 = 4X（4）
+PASS  环半径 = 3.45X（实际 3.45）
+PASS  描边 = 1.1X
+PASS  3.45X + 1.1X/2 = 4X（外径）
+PASS  内半径 = 2.9X
+PASS  节点半径 0.55X（⌀1.1X）
+PASS  缺口 78° → 环扫 282°
+PASS  docs/diagrams/circle-crop.svg 含 12X 与 2X 标注
+PASS  docs/diagrams/circle-crop.svg 含容器圆/外接圆/节点（4 个 circle）
+PASS  docs/diagrams/circle-crop-dark.svg 含 12X 与 2X 标注
+PASS  docs/diagrams/circle-crop-dark.svg 含容器圆/外接圆/节点（4 个 circle）
+PASS  误用示例 8 条（实际 8）
+PASS  board.html 含场景矩阵章节
+PASS  board.html 表格行数 ≥ 12
+PASS  规范页 PDF 存在
+PASS  figma/code.js 存在
+PASS  code.js 内嵌 sets 数据
+PASS  code.js 已注入数据（无占位符）
+PASS  插件调用 createComponent 生成组件
+
+---- 2706 verify ----
+PASS 76 / FAIL 0
+ALL CHECKS PASSED
+EXIT=0

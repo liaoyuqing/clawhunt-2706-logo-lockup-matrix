@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>2706 品牌规范 · 02 标志组合</title>
+<style>
+:root{--ink:#0F2E33;--accent:#C9764A;--muted:#5B6B6F;--line:#C9D3D4;--soft:#F3F6F5}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;color:var(--ink);font-family:"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+.page{width:1440px;margin:0 auto;padding:0 0 40px}
+.masthead{display:flex;align-items:flex-end;justify-content:space-between;padding:34px 56px 18px;border-bottom:1px solid var(--line)}
+.masthead .eyebrow{font:600 12px/1.4 "Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.masthead h1{font-size:40px;line-height:1.1;margin:10px 0 6px;font-weight:700}
+.masthead .sub{font-size:14px;color:var(--muted)}
+.masthead .meta{text-align:right;font-size:12px;line-height:1.9;color:var(--muted)}
+.masthead .meta b{color:var(--ink);font-weight:600}
+.section{padding:38px 56px 10px;border-bottom:1px solid var(--line);page-break-after:always;break-after:page}
+.section:last-child{border-bottom:0}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+.sec-no{font:700 13px/1 "Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;color:var(--accent)}
+.sec-head h2{font-size:24px;margin:0;font-weight:700}
+.sec-head .note{margin-left:auto;font-size:12px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px;background:#fff;break-inside:avoid}
+.card .tag{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.code{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 7px;border-radius:7px;background:var(--ink);color:#fff;font:700 13px/1 "Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:.04em}
+.card h3{font-size:15px;margin:0;font-weight:600}
+.card .diagram{background:var(--soft);border-radius:10px;padding:10px 6px;margin:10px 0 12px;display:flex;align-items:center;justify-content:center;min-height:172px}
+.card .diagram svg{width:auto;max-width:100%;max-height:210px;height:auto}
+dl.kv{display:grid;grid-template-columns:72px 1fr;gap:5px 10px;margin:0;font-size:12px;line-height:1.55}
+dl.kv dt{color:var(--muted)}
+dl.kv dd{margin:0;color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1px solid var(--ink);padding:8px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:8px 8px;vertical-align:top;line-height:1.5}
+tr:nth-child(even) td{background:#FAFBFB}
+.chip{display:inline-block;padding:2px 7px;border-radius:6px;font:700 11px/1.5 "Inter","Helvetica Neue",Arial,sans-serif}
+.chip.p{background:#0F2E33;color:#fff}
+.chip.s{background:#E9EEEE;color:#0F2E33}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+ul.rules{margin:0;padding-left:18px;font-size:13px;line-height:1.85}
+ul.rules li::marker{color:var(--accent)}
+.circle-wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:start}
+.measure{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.measure h4{margin:0 0 10px;font-size:14px}
+.measure table td,.measure table th{font-size:12px;padding:6px 6px}
+.swatches{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+.sw{width:118px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sw .bar{height:44px}
+.sw .cap{padding:7px 9px;font-size:11px;line-height:1.5}
+.sw .cap b{display:block;font:600 11px/1.5 "Inter","Helvetica Neue",Arial,sans-serif}
+.footer{padding:18px 56px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between}
+@media print{
+  @page{size:A4 landscape;margin:9mm}
+  body{background:#fff}
+  .page{width:auto;padding:0}
+  .masthead{padding:0 0 10px}
+  .section{padding:14px 0 0;border-bottom:0}
+  .card{break-inside:avoid}
+  table{font-size:10.5px}
+  .sec-head h2{font-size:20px}
+}
+</style></head>
+<body><div class="page">
+<header class="masthead">
+  <div>
+    <div class="eyebrow">Brand Guidelines · 02 Logo Lockups</div>
+    <h1>标志组合与使用场景规范</h1>
+    <div class="sub">栖集空间 · QIJI SPACE　六种组合方式 · 十二个使用场景 · 1X = 8 px</div>
+  </div>
+  <div class="meta">文档 <b>02 标志组合</b><br>版本 <b>v1.0</b>　单位 <b>X = 8 px</b><br>组合 <b>6</b>　场景 <b>12</b>　误用 <b>8</b><br>本页由 <b>design/*.json</b> 程序化生成</div>
+</header>
+
+<section class="section" id="s01">
+  <div class="sec-head"><span class="sec-no">01</span><h2>图形构成与栅格</h2><span class="note">8X × 8X · 环外径 4.00X · 缺口 78°</span></div>
+  <div class="grid2">
+    <div class="card"><div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 17.4" width="216" height="139.2" role="img" aria-label="图形构成栅格">
+  <title>图形构成（8X 栅格）</title><g fill="none">
+  <path d="M 6.4 4.4 V 12.4 M 6.4 4.4 H 14.4 M 7.4 4.4 V 12.4 M 6.4 5.4 H 14.4 M 8.4 4.4 V 12.4 M 6.4 6.4 H 14.4 M 9.4 4.4 V 12.4 M 6.4 7.4 H 14.4 M 10.4 4.4 V 12.4 M 6.4 8.4 H 14.4 M 11.4 4.4 V 12.4 M 6.4 9.4 H 14.4 M 12.4 4.4 V 12.4 M 6.4 10.4 H 14.4 M 13.4 4.4 V 12.4 M 6.4 11.4 H 14.4 M 14.4 4.4 V 12.4 M 6.4 12.4 H 14.4 " stroke="#C9D3D4" stroke-width="0.04" fill="none"/>
+  <rect x="6.4" y="4.4" width="8" height="8" fill="none" stroke="#C9D3D4" stroke-width="0.08" stroke-dasharray="0.4 0.3"/>
+  <path d="M 13.845 8.219 A 3.45 3.45 0 1 1 10.94 4.992" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.964" cy="6.091" r="0.55" fill="#0F2E33"/>
+  <path d="M 6.4 13.05 L 6.4 13.75 M 14.4 13.05 L 14.4 13.75 M 6.4 13.4 L 14.4 13.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10.4" y="14.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 4.75 4.4 L 5.45 4.4 M 4.75 12.4 L 5.45 12.4 M 5.1 4.4 L 5.1 12.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.32" y="8.65" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 15.55 4.4 L 16.25 4.4 M 15.55 12.4 L 16.25 12.4 M 15.9 4.4 L 15.9 12.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.12" y="8.65" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">外径 4X</text>
+  <text x="0.4" y="2.4" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="1" font-weight="600" fill="#0F2E33">图形构成 · 8X 栅格</text>
+  <text x="0.4" y="15.1" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.82" fill="#0F2E33">环 3.45X · 描边 1.1X · 缺口 78° · 节点 ⌀1.1X</text>
+  <text x="0.4" y="16.4" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.78" fill="#5B6B6F">外径 = 3.45X + 0.55X = 4.00X，图形外接圆半径恰为 4X</text>
+  </g></svg></div></div>
+    <div>
+      <ul class="rules">
+        <li><b>环</b>：外径 4.00X（半径 3.45X + 描边 1.1X 的一半），内径 2.90X，是空间边界的抽象。</li>
+        <li><b>缺口</b>：78°，开口朝右上（-42°），表示"对会员开放的入口"。</li>
+        <li><b>节点</b>：⌀1.1X 的实心圆，落在缺口中心，代表被连接的会员。</li>
+        <li><b>外接圆</b>：图形最远点为 4.00X，故外接圆半径恰为 4X —— 这是圆形裁切四向留白天然相等的原因。</li>
+        <li><b>单色</b>：图形只用一种颜色，不做渐变、不做双色描边，保证丝印与刺绣可复现。</li>
+      </ul>
+      <div class="swatches">
+        <div class="sw"><div class="bar" style="background:#0F2E33"></div><div class="cap"><b>#0F2E33</b>主色 · 深松</div></div>
+        <div class="sw"><div class="bar" style="background:#C9764A"></div><div class="cap"><b>#C9764A</b>辅色 · 赤陶</div></div>
+        <div class="sw"><div class="bar" style="background:#5B6B6F"></div><div class="cap"><b>#5B6B6F</b>辅助文字</div></div>
+        <div class="sw"><div class="bar" style="background:#F3F6F5"></div><div class="cap"><b>#F3F6F5</b>浅底</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s02">
+  <div class="sec-head"><span class="sec-no">02</span><h2>六种组合方式</h2><span class="note">每张图内的尺寸线均以 X 计；虚线为 2X 安全空间</span></div>
+  <div class="grid2"><article class="card" data-combo="A">
+  <div class="tag"><span class="code">A</span><h3>横版（图形在左，中英文字标在右）</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.5 20" width="260" height="160" role="img" aria-label="标志组合 A 间距标注">
+  <title>标志组合 A 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="24" height="12" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <path d="M 6 5.5 V 13.5 M 6 5.5 H 14 M 7 5.5 V 13.5 M 6 6.5 H 14 M 8 5.5 V 13.5 M 6 7.5 H 14 M 9 5.5 V 13.5 M 6 8.5 H 14 M 10 5.5 V 13.5 M 6 9.5 H 14 M 11 5.5 V 13.5 M 6 10.5 H 14 M 12 5.5 V 13.5 M 6 11.5 H 14 M 13 5.5 V 13.5 M 6 12.5 H 14 M 14 5.5 V 13.5 M 6 13.5 H 14 " stroke="#C9D3D4" stroke-width="0.035" fill="none" opacity="0.55"/>
+  <path d="M 13.445 9.319 A 3.45 3.45 0 1 1 10.54 6.092" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.564" cy="7.191" r="0.55" fill="#0F2E33"/>
+  <text x="16" y="9.425" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="16" y="11.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  <path d="M 6 14.75 L 6 15.45 M 14 14.75 L 14 15.45 M 6 15.1 L 14 15.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="16.05" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 3.75 5.5 L 4.45 5.5 M 3.75 13.5 L 4.45 13.5 M 4.1 5.5 L 4.1 13.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.32" y="9.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 14 3.75 L 14 4.45 M 16 3.75 L 16 4.45 M 14 4.1 L 16 4.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="15" y="3.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 26.55 9.875 L 27.25 9.875 M 26.55 10.375 L 27.25 10.375 M 26.9 9.875 L 26.9 10.375" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="27.12" y="10.375" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">0.5X</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 16.55 L 6 17.25 M 26 16.55 L 26 17.25 M 6 16.9 L 26 16.9" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16" y="17.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">20X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>8 : 10</dd><dt>图形↔字标</dt><dd>2X</dd><dt>中文↔英文</dt><dd>0.5X</dd><dt>标语间距</dt><dd>—</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>96 px（数字）／28.8 mm（印刷）</dd><dt>对齐</dt><dd>左对齐（字标基线与图形视觉中线对齐）</dd></dl>
+</article>
+<article class="card" data-combo="B">
+  <div class="tag"><span class="code">B</span><h3>竖版（图形在上，字标居中在下）</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22.5 26.5" width="180" height="212" role="img" aria-label="标志组合 B 间距标注">
+  <title>标志组合 B 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="14" height="18.5" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <path d="M 7 5.5 V 13.5 M 7 5.5 H 15 M 8 5.5 V 13.5 M 7 6.5 H 15 M 9 5.5 V 13.5 M 7 7.5 H 15 M 10 5.5 V 13.5 M 7 8.5 H 15 M 11 5.5 V 13.5 M 7 9.5 H 15 M 12 5.5 V 13.5 M 7 10.5 H 15 M 13 5.5 V 13.5 M 7 11.5 H 15 M 14 5.5 V 13.5 M 7 12.5 H 15 M 15 5.5 V 13.5 M 7 13.5 H 15 " stroke="#C9D3D4" stroke-width="0.035" fill="none" opacity="0.55"/>
+  <path d="M 14.445 9.319 A 3.45 3.45 0 1 1 11.54 6.092" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="13.564" cy="7.191" r="0.55" fill="#0F2E33"/>
+  <text x="11" y="17.55" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="middle" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="11" y="19.725" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="middle" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  <path d="M 6 14.75 L 6 15.45 M 14 14.75 L 14 15.45 M 6 15.1 L 14 15.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="16.05" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 3.75 5.5 L 4.45 5.5 M 3.75 13.5 L 4.45 13.5 M 4.1 5.5 L 4.1 13.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.32" y="9.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 14 3.75 L 14 4.45 M 16 3.75 L 16 4.45 M 14 4.1 L 16 4.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="15" y="3.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 16.55 18 L 17.25 18 M 16.55 18.75 L 17.25 18.75 M 16.9 18 L 16.9 18.75" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="17.12" y="18.625" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">0.75X</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 23.05 L 6 23.75 M 16 23.05 L 16 23.75 M 6 23.4 L 16 23.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="11" y="24.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">10X</text>
+  <path d="M 2.25 5.5 L 2.95 5.5 M 2.25 20 L 2.95 20 M 2.6 5.5 L 2.6 20" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="2.82" y="13" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">14.5X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>8 : 10</dd><dt>图形↔字标</dt><dd>2X</dd><dt>中文↔英文</dt><dd>0.75X</dd><dt>标语间距</dt><dd>—</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>48 px（数字）／14.4 mm（印刷）</dd><dt>对齐</dt><dd>居中对齐（图形、中文、英文共轴线）</dd></dl>
+</article>
+<article class="card" data-combo="C">
+  <div class="tag"><span class="code">C</span><h3>纯图形</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20.5 20" width="164" height="160" role="img" aria-label="标志组合 C 间距标注">
+  <title>标志组合 C 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="12" height="12" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <path d="M 6 5.5 V 13.5 M 6 5.5 H 14 M 7 5.5 V 13.5 M 6 6.5 H 14 M 8 5.5 V 13.5 M 6 7.5 H 14 M 9 5.5 V 13.5 M 6 8.5 H 14 M 10 5.5 V 13.5 M 6 9.5 H 14 M 11 5.5 V 13.5 M 6 10.5 H 14 M 12 5.5 V 13.5 M 6 11.5 H 14 M 13 5.5 V 13.5 M 6 12.5 H 14 M 14 5.5 V 13.5 M 6 13.5 H 14 " stroke="#C9D3D4" stroke-width="0.035" fill="none" opacity="0.55"/>
+  <path d="M 13.445 9.319 A 3.45 3.45 0 1 1 10.54 6.092" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.564" cy="7.191" r="0.55" fill="#0F2E33"/>
+  <path d="M 6 14.75 L 6 15.45 M 14 14.75 L 14 15.45 M 6 15.1 L 14 15.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="16.05" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 3.75 5.5 L 4.45 5.5 M 3.75 13.5 L 4.45 13.5 M 4.1 5.5 L 4.1 13.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.32" y="9.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 16.55 L 6 17.25 M 14 16.55 L 14 17.25 M 6 16.9 L 14 16.9" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="17.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>1 : 1（单图形）</dd><dt>图形↔字标</dt><dd>—</dd><dt>中文↔英文</dt><dd>—</dd><dt>标语间距</dt><dd>—</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>24 px（数字）／8 mm（印刷）</dd><dt>对齐</dt><dd>不适用的单图形</dd></dl>
+</article>
+<article class="card" data-combo="D">
+  <div class="tag"><span class="code">D</span><h3>纯中文字标</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22.5 14.5" width="180" height="116" role="img" aria-label="标志组合 D 间距标注">
+  <title>标志组合 D 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="14" height="6.5" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <text x="6" y="7.55" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 11.05 L 6 11.75 M 16 11.05 L 16 11.75 M 6 11.4 L 16 11.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="11" y="12.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">10X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>10 : 1（单字标）</dd><dt>图形↔字标</dt><dd>—</dd><dt>中文↔英文</dt><dd>—</dd><dt>标语间距</dt><dd>—</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>48 px（数字）／14.4 mm（印刷）</dd><dt>对齐</dt><dd>左对齐（单行字标）</dd></dl>
+</article>
+<article class="card" data-combo="E">
+  <div class="tag"><span class="code">E</span><h3>中英双语横版（中文在上、英文在下）</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.5 20" width="260" height="160" role="img" aria-label="标志组合 E 间距标注">
+  <title>标志组合 E 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="24" height="12" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <path d="M 6 5.5 V 13.5 M 6 5.5 H 14 M 7 5.5 V 13.5 M 6 6.5 H 14 M 8 5.5 V 13.5 M 6 7.5 H 14 M 9 5.5 V 13.5 M 6 8.5 H 14 M 10 5.5 V 13.5 M 6 9.5 H 14 M 11 5.5 V 13.5 M 6 10.5 H 14 M 12 5.5 V 13.5 M 6 11.5 H 14 M 13 5.5 V 13.5 M 6 12.5 H 14 M 14 5.5 V 13.5 M 6 13.5 H 14 " stroke="#C9D3D4" stroke-width="0.035" fill="none" opacity="0.55"/>
+  <path d="M 13.445 9.319 A 3.45 3.45 0 1 1 10.54 6.092" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.564" cy="7.191" r="0.55" fill="#0F2E33"/>
+  <text x="16" y="9.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="16" y="11.67" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.5" font-weight="700" text-anchor="start" letter-spacing="0.27" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  <path d="M 6 14.75 L 6 15.45 M 14 14.75 L 14 15.45 M 6 15.1 L 14 15.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="16.05" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 3.75 5.5 L 4.45 5.5 M 3.75 13.5 L 4.45 13.5 M 4.1 5.5 L 4.1 13.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.32" y="9.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 14 3.75 L 14 4.45 M 16 3.75 L 16 4.45 M 14 4.1 L 16 4.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="15" y="3.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 26.55 9.5 L 27.25 9.5 M 26.55 10.5 L 27.25 10.5 M 26.9 9.5 L 26.9 10.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="27.12" y="10.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">1X</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 16.55 L 6 17.25 M 26 16.55 L 26 17.25 M 6 16.9 L 26 16.9" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16" y="17.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">20X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>8 : 10</dd><dt>图形↔字标</dt><dd>2X</dd><dt>中文↔英文</dt><dd>1X</dd><dt>标语间距</dt><dd>—</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>96 px（数字）／28.8 mm（印刷）</dd><dt>对齐</dt><dd>左对齐（中文与英文左端起齐）</dd></dl>
+</article>
+<article class="card" data-combo="F">
+  <div class="tag"><span class="code">F</span><h3>带标语版（标语用占位文字「标语占位」）</h3></div>
+  <div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32.5 20" width="260" height="160" role="img" aria-label="标志组合 F 间距标注">
+  <title>标志组合 F 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="24" height="12" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <path d="M 6 5.5 V 13.5 M 6 5.5 H 14 M 7 5.5 V 13.5 M 6 6.5 H 14 M 8 5.5 V 13.5 M 6 7.5 H 14 M 9 5.5 V 13.5 M 6 8.5 H 14 M 10 5.5 V 13.5 M 6 9.5 H 14 M 11 5.5 V 13.5 M 6 10.5 H 14 M 12 5.5 V 13.5 M 6 11.5 H 14 M 13 5.5 V 13.5 M 6 12.5 H 14 M 14 5.5 V 13.5 M 6 13.5 H 14 " stroke="#C9D3D4" stroke-width="0.035" fill="none" opacity="0.55"/>
+  <path d="M 13.445 9.319 A 3.45 3.45 0 1 1 10.54 6.092" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.564" cy="7.191" r="0.55" fill="#0F2E33"/>
+  <text x="16" y="8.3" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="16" y="10.225" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  <text x="16" y="12.525" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="1.25" font-weight="500" text-anchor="start" letter-spacing="0.25" textLength="5" lengthAdjust="spacing" fill="#5B6B6F">标语占位</text>
+  <path d="M 6 14.75 L 6 15.45 M 14 14.75 L 14 15.45 M 6 15.1 L 14 15.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10" y="16.05" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 3.75 5.5 L 4.45 5.5 M 3.75 13.5 L 4.45 13.5 M 4.1 5.5 L 4.1 13.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.32" y="9.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 14 3.75 L 14 4.45 M 16 3.75 L 16 4.45 M 14 4.1 L 16 4.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="15" y="3.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 26.55 8.75 L 27.25 8.75 M 26.55 9.25 L 27.25 9.25 M 26.9 8.75 L 26.9 9.25" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="27.12" y="9.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">0.5X</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 16.55 L 6 17.25 M 26 16.55 L 26 17.25 M 6 16.9 L 26 16.9" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16" y="17.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">20X</text>
+  </g>
+</svg>
+</div>
+  <dl class="kv"><dt>构成比例</dt><dd>8 : 10</dd><dt>图形↔字标</dt><dd>2X</dd><dt>中文↔英文</dt><dd>0.5X</dd><dt>标语间距</dt><dd>1X</dd><dt>安全空间</dt><dd>2X（四向）</dd><dt>最小尺寸</dt><dd>96 px（数字）／28.8 mm（印刷）</dd><dt>对齐</dt><dd>左对齐（标语随字标左端起齐）</dd></dl>
+</article></div>
+</section>
+
+<section class="section" id="s03">
+  <div class="sec-head"><span class="sec-no">03</span><h2>间距、安全空间与最小尺寸</h2><span class="note">最小尺寸按"中文字标 ≥12 px / 英文 ≥6 px（印刷 3.6 mm / 1.8 mm）"反算</span></div>
+  <table>
+    <thead><tr><th>组合</th><th>名称</th><th>图形</th><th>图形↔字标</th><th>中文↔英文</th><th>标语</th><th>安全空间</th><th>最小尺寸</th><th>构成比例</th></tr></thead>
+    <tbody><tr><td><b>A</b></td><td>横版（图形在左，中英文字标在右）</td>
+    <td>8X</td><td>2X</td>
+    <td>0.5X</td><td>—</td>
+    <td>2X</td><td>96 px / 28.8 mm</td><td>8 : 10</td></tr><tr><td><b>B</b></td><td>竖版（图形在上，字标居中在下）</td>
+    <td>8X</td><td>2X</td>
+    <td>0.75X</td><td>—</td>
+    <td>2X</td><td>48 px / 14.4 mm</td><td>8 : 10</td></tr><tr><td><b>C</b></td><td>纯图形</td>
+    <td>8X</td><td>—</td>
+    <td>—</td><td>—</td>
+    <td>2X</td><td>24 px / 8 mm</td><td>1 : 1（单图形）</td></tr><tr><td><b>D</b></td><td>纯中文字标</td>
+    <td>—</td><td>—</td>
+    <td>—</td><td>—</td>
+    <td>2X</td><td>48 px / 14.4 mm</td><td>10 : 1（单字标）</td></tr><tr><td><b>E</b></td><td>中英双语横版（中文在上、英文在下）</td>
+    <td>8X</td><td>2X</td>
+    <td>1X</td><td>—</td>
+    <td>2X</td><td>96 px / 28.8 mm</td><td>8 : 10</td></tr><tr><td><b>F</b></td><td>带标语版（标语用占位文字「标语占位」）</td>
+    <td>8X</td><td>2X</td>
+    <td>0.5X</td><td>1X</td>
+    <td>2X</td><td>96 px / 28.8 mm</td><td>8 : 10</td></tr></tbody>
+  </table>
+  <p class="small muted">安全空间：以标志外接矩形为基准，四向各留 2X 的空白，空白内不得出现任何文字、图形、边框或图片边缘。最小尺寸为单侧宽度；低于下限时改用上一级组合（例如 A → C）。</p>
+</section>
+
+<section class="section" id="s04">
+  <div class="sec-head"><span class="sec-no">04</span><h2>使用场景矩阵</h2><span class="note">12 个场景 · 每个场景 1 首选 + 1 备选</span></div>
+  <table>
+    <thead><tr><th>编号</th><th>场景</th><th>环境</th><th>标志尺寸</th><th>首选</th><th>备选</th><th>首选理由</th><th>备选理由</th></tr></thead>
+    <tbody><tr>
+    <td><b>S01</b></td><td>官网顶栏</td><td class="muted">桌面 Web，浅底，导航行高 64 px</td><td>标志高 32–40 px</td>
+    <td><span class="chip p">A</span></td><td><span class="chip s">E</span></td>
+    <td>顶栏横向空间充裕，A 的 8:10 构图中文字标与导航同基线，最省高度</td><td class="muted">双语站点需要英文与中文同等权重时换 E</td></tr><tr>
+    <td><b>S02</b></td><td>工作台导航（展开）</td><td class="muted">左侧栏 240 px，浅底</td><td>标志高 28 px</td>
+    <td><span class="chip p">A</span></td><td><span class="chip s">D</span></td>
+    <td>240 px 侧栏恰好容纳 A 的 20X 宽，横向版与菜单左对齐</td><td class="muted">侧栏收窄到 200 px 以下或纯单色印刷时用 D</td></tr><tr>
+    <td><b>S03</b></td><td>工作台导航（折叠）</td><td class="muted">图标态侧栏 64 px</td><td>32×32 px</td>
+    <td><span class="chip p">C</span></td><td><span class="chip s">A</span></td>
+    <td>折叠态只有 64 px 宽，纯图形不压缩字标，识别率最高</td><td class="muted">悬停浮层或展开动画的起始帧可用 A</td></tr><tr>
+    <td><b>S04</b></td><td>小程序启动页</td><td class="muted">375×667 竖屏，品牌深底</td><td>宽 96 px（12X）</td>
+    <td><span class="chip p">B</span></td><td><span class="chip s">F</span></td>
+    <td>启动页竖向构图，B 的中轴线与页面中心线重合</td><td class="muted">带活动主题时用 F，标语位替换为当期主题</td></tr><tr>
+    <td><b>S05</b></td><td>小程序导航栏</td><td class="muted">微信导航栏 44 px，白底</td><td>标志高 24 px</td>
+    <td><span class="chip p">D</span></td><td><span class="chip s">C</span></td>
+    <td>导航栏高度受限，D 的中文字标在 24 px 高时仍可读</td><td class="muted">导航栏需要与其它图标同构时退到 C</td></tr><tr>
+    <td><b>S06</b></td><td>社交账号与小程序头像（圆形裁切）</td><td class="muted">圆形 96 px 容器，浅底或深底</td><td>直径 96 px（12X）</td>
+    <td><span class="chip p">C</span></td><td><span class="chip s">C</span></td>
+    <td>圆形裁切只允许纯图形，字标会被圆边切掉；C 的圆形轮廓在裁切后不失真</td><td class="muted">深色列表页用反白 C，同一几何、只换底色</td></tr><tr>
+    <td><b>S07</b></td><td>名片</td><td class="muted">90×54 mm 纸品，300 g</td><td>宽 28 mm</td>
+    <td><span class="chip p">A</span></td><td><span class="chip s">D</span></td>
+    <td>名片横向信息结构，A 与姓名、职务区左对齐形成一条视觉轴</td><td class="muted">单色烫印或极简版面只保留 D</td></tr><tr>
+    <td><b>S08</b></td><td>信纸</td><td class="muted">A4 100 g 纸，页脚</td><td>宽 24 mm</td>
+    <td><span class="chip p">D</span></td><td><span class="chip s">A</span></td>
+    <td>页脚空间窄且常为单色印刷，D 无图形、最稳</td><td class="muted">彩色页眉用 A，与正文左边界对齐</td></tr><tr>
+    <td><b>S09</b></td><td>空间导视</td><td class="muted">亚克力字牌，观看距离 3–5 m</td><td>宽 ≥ 60 mm</td>
+    <td><span class="chip p">C</span></td><td><span class="chip s">A</span></td>
+    <td>远距离以图形轮廓识别，C 的圆形在 5 m 外仍可辨</td><td class="muted">入口主牌需要完整名称时用 A</td></tr><tr>
+    <td><b>S10</b></td><td>活动背景板</td><td class="muted">6×3 m 喷绘，观看距离 5 m+</td><td>宽 ≥ 800 mm</td>
+    <td><span class="chip p">F</span></td><td><span class="chip s">B</span></td>
+    <td>背景板要承载活动主题，F 自带标语位</td><td class="muted">竖版易拉宝用 B，居中构图更稳</td></tr><tr>
+    <td><b>S11</b></td><td>礼品物料</td><td class="muted">马克杯 / 帆布袋曲面印刷</td><td>宽 20–30 mm</td>
+    <td><span class="chip p">C</span></td><td><span class="chip s">E</span></td>
+    <td>曲面印刷套色容错低，C 的圆形轮廓不依赖直线对齐</td><td class="muted">礼盒平面正面可用 E 承载中英双语</td></tr><tr>
+    <td><b>S12</b></td><td>邮件签名 / 文档页眉</td><td class="muted">邮件 600 px 宽，白底</td><td>宽 160 px</td>
+    <td><span class="chip p">A</span></td><td><span class="chip s">D</span></td>
+    <td>邮件正文窄且多为浅底，A 在 160 px 内仍可读</td><td class="muted">纯文本签名无法嵌图时用 D 的文字排版</td></tr></tbody>
+  </table>
+</section>
+
+<section class="section" id="s05">
+  <div class="sec-head"><span class="sec-no">05</span><h2>圆形裁切与头像留白</h2><span class="note">容器 12X · 图形 8X · 四向留白 2X</span></div>
+  <div class="circle-wrap">
+    <div class="card"><div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 19.8" width="160" height="158.4" role="img" aria-label="圆形裁切留白示意">
+  <title>圆形裁切：四向留白 2X</title><g fill="none">
+  <circle cx="9.6" cy="9.2" r="6" fill="#F3F6F5" stroke="#C9D3D4" stroke-width="0.06"/>
+  <circle cx="9.6" cy="9.2" r="6" fill="none" stroke="#C9764A" stroke-width="0.09" stroke-dasharray="0.6 0.35" opacity="0.9"/>
+  <circle cx="9.6" cy="9.2" r="4" fill="none" stroke="#5B6B6F" stroke-width="0.04" stroke-dasharray="0.25 0.3" opacity="0.8"/>
+  <path d="M 13.045 9.019 A 3.45 3.45 0 1 1 10.14 5.792" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.164" cy="6.891" r="0.55" fill="#0F2E33"/>
+  <path d="M 3.6 15.95 L 3.6 16.65 M 5.6 15.95 L 5.6 16.65 M 3.6 16.3 L 5.6 16.3" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.6" y="17.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 13.6 15.95 L 13.6 16.65 M 15.6 15.95 L 15.6 16.65 M 13.6 16.3 L 15.6 16.3" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="14.6" y="17.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 16.35 3.2 L 17.05 3.2 M 16.35 5.2 L 17.05 5.2 M 16.7 3.2 L 16.7 5.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.92" y="4.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 16.35 13.2 L 17.05 13.2 M 16.35 15.2 L 17.05 15.2 M 16.7 13.2 L 16.7 15.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.92" y="14.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 3.6 1.75 L 3.6 2.45 M 15.6 1.75 L 15.6 2.45 M 3.6 2.1 L 15.6 2.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="9.6" y="1.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">12X 容器</text>
+  <path d="M 2.15 5.2 L 2.85 5.2 M 2.15 13.2 L 2.85 13.2 M 2.5 5.2 L 2.5 13.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="2.72" y="9.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <text x="9.6" y="17.9" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.82" font-weight="600" text-anchor="middle" fill="#0F2E33">四向留白均为 2X：12X − 8X = 2X + 2X</text>
+  </g></svg></div></div>
+    <div>
+      <ul class="rules">
+        <li>头像容器直径 <b>12X</b>，纯图形按 <b>8X</b> 等比放入，四向留白各 <b>2X</b>（12X − 8X = 2X + 2X）。</li>
+        <li>因为图形外接圆半径就是 4X，四条轴线上的留白天然相等，不需要额外做"视觉补偿"。</li>
+        <li>96 px 头像对应 X = 8 px，留白 <b>16 px</b>；48 px 头像留白 8 px；两者比例一致，等比缩放即可。</li>
+        <li>圆形内只放纯图形 C；迷你尺寸（&lt; 24 px）可去掉节点，只留环与缺口。</li>
+        <li>背景：浅底用深松，深底用反白；照片背景需加 12% 深松遮罩，不得直接压图。</li>
+      </ul>
+      <div class="measure">
+        <h4>四向留白实测（PNG 像素扫描）</h4>
+        <table><thead><tr><th>方向</th><th>期望</th><th>实测</th><th>结论</th></tr></thead>
+        <tbody>
+          <tr><td>左</td><td>2X = 16 px</td><td>16 px</td><td>一致</td></tr>
+          <tr><td>右</td><td>2X = 16 px</td><td>16 px</td><td>一致</td></tr>
+          <tr><td>上</td><td>2X = 16 px</td><td>16 px</td><td>一致</td></tr>
+          <tr><td>下</td><td>2X = 16 px</td><td>16 px</td><td>一致</td></tr>
+        </tbody></table>
+        <p class="small muted" style="margin:8px 0 0">原始数值见 <code>docs/checks/circle-crop-measure.json</code>，脚本 <code>tools/measure_circle.py</code>。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="s06">
+  <div class="sec-head"><span class="sec-no">06</span><h2>误用示例</h2><span class="note">八条红线，出现任意一条即为不合格物料</span></div>
+  <div class="grid2"><article class="card" data-misuse="M01"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M01 拉伸变形">
+  <title>误用 M01 拉伸变形</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 3.2)"><g transform="scale(1.4 1)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g></g><rect x="1" y="1.2" width="23" height="12" fill="none" stroke="#B4432F" stroke-width="0.06" stroke-dasharray="0.4 0.3"/></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M01 · 拉伸变形</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">图形与字标横向拉伸 40%</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 禁止非等比缩放</text>
+</svg></div></article>
+<article class="card" data-misuse="M02"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M02 旋转">
+  <title>误用 M02 旋转</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 3.2)"><g transform="rotate(12 10 4)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g></g><rect x="1" y="1.2" width="20" height="12" fill="none" stroke="#B4432F" stroke-width="0.06" stroke-dasharray="0.4 0.3"/></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M02 · 旋转</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">整体旋转 12°</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 标志只能水平放置</text>
+</svg></div></article>
+<article class="card" data-misuse="M03"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M03 改用非品牌色">
+  <title>误用 M03 改用非品牌色</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 3.2)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#7A6FF0" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#7A6FF0"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#7A6FF0">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#7A6FF0">QIJI SPACE</text>
+  </g></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M03 · 改用非品牌色</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">主色改为紫 #7A6FF0、辅色改为荧光绿</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 只用规范色板</text>
+</svg></div></article>
+<article class="card" data-misuse="M04"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M04 低对比背景">
+  <title>误用 M04 低对比背景</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><rect x="1" y="1.2" width="24" height="11.5" fill="#D9D2C3"/><g transform="translate(3 3.2)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M04 · 低对比背景</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">深松主色压在米灰 #D9D2C3 上（≈2.1:1）</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 背景与标志对比度 ≥ 4.5:1</text>
+</svg></div></article>
+<article class="card" data-misuse="M05"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M05 加描边、投影、发光">
+  <title>误用 M05 加描边、投影、发光</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 3.2)" filter="url(#f1)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="0.18" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M05 · 加描边、投影、发光</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">描边 0.18X + 投影 0.4X</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 不加任何图层样式</text>
+</svg></div></article>
+<article class="card" data-misuse="M06"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M06 安全空间不足">
+  <title>误用 M06 安全空间不足</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><rect x="2" y="2.2" width="22" height="10" fill="#FFFFFF" stroke="#B4432F" stroke-width="0.07"/><g transform="translate(3 3.2)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M06 · 安全空间不足</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">只留 1X，标志贴边</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 四向至少留 2X</text>
+</svg></div></article>
+<article class="card" data-misuse="M07"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M07 小于最小尺寸">
+  <title>误用 M07 小于最小尺寸</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 4.2) scale(0.25)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  <text x="10" y="3.925" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <text x="10" y="5.85" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.25" font-weight="700" text-anchor="start" letter-spacing="0.175" textLength="10" lengthAdjust="spacing" fill="#0F2E33">QIJI SPACE</text>
+  </g><text x="9" y="7.2" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.7" fill="#5B6B6F">40 px 宽（实际渲染）</text></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M07 · 小于最小尺寸</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">A 组合压到 40 px 宽（下限 96 px）</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 不小于各组合最小尺寸</text>
+</svg></div></article>
+<article class="card" data-misuse="M08"><div class="diagram" style="padding:6px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 15" width="240" height="120" role="img" aria-label="误用示例 M08 拆分重组">
+  <title>误用 M08 拆分重组</title>
+  <defs><filter id="f1" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0.25" dy="0.35" stdDeviation="0.3" flood-color="#0F2E33" flood-opacity="0.45"/></filter></defs>
+  <rect x="0" y="0" width="30" height="15" fill="#FFFFFF"/>
+  <g fill="none"><g transform="translate(3 3.2)">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#0F2E33"/>
+  </g><text x="3" y="15.2" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.2" font-weight="600" fill="#0F2E33">栖集空间</text></g><text x="3" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.92" font-weight="600" fill="#B4432F">M08 · 拆分重组</text>
+  <text x="3" y="14.05" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.74" fill="#5B6B6F">图形 8X + 字标另起、间距 4X</text>
+  <text x="29" y="12.8" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.86" font-weight="600" text-anchor="end" fill="#0F2E33">✕ 不重排图形与字标</text>
+</svg></div></article></div>
+</section>
+
+<section class="section" id="s07">
+  <div class="sec-head"><span class="sec-no">07</span><h2>交付资产与文件命名</h2><span class="note">六个 SVG 遵循 logo_组合代码_fullcolor.svg</span></div>
+  <table>
+    <thead><tr><th>组合</th><th>文件名</th><th>画布（px @ X=8）</th><th>构成</th><th>最小尺寸</th></tr></thead>
+    <tbody><tr><td><b>A</b></td><td><code>logo_A_fullcolor.svg</code></td><td>160 × 64</td><td>横版（图形在左，中英文字标在右）</td><td>96 px</td></tr><tr><td><b>B</b></td><td><code>logo_B_fullcolor.svg</code></td><td>80 × 116</td><td>竖版（图形在上，字标居中在下）</td><td>48 px</td></tr><tr><td><b>C</b></td><td><code>logo_C_fullcolor.svg</code></td><td>64 × 64</td><td>纯图形</td><td>24 px</td></tr><tr><td><b>D</b></td><td><code>logo_D_fullcolor.svg</code></td><td>80 × 20</td><td>纯中文字标</td><td>48 px</td></tr><tr><td><b>E</b></td><td><code>logo_E_fullcolor.svg</code></td><td>160 × 64</td><td>中英双语横版（中文在上、英文在下）</td><td>96 px</td></tr><tr><td><b>F</b></td><td><code>logo_F_fullcolor.svg</code></td><td>160 × 64</td><td>带标语版（标语用占位文字「标语占位」）</td><td>96 px</td></tr></tbody>
+  </table>
+  <p class="small muted">SVG 以 X 为单位书写 <code>viewBox</code>（如 A 组合为 <code>0 0 20 8</code>），<code>width/height</code> 给出 X=8 px 时的像素尺寸；文字使用 <code>textLength</code> 锁定字标宽度，换字体不改几何。文字为活字（未转曲），落版前请按 <code>README.md</code> 的字体要求转曲或嵌入。</p>
+</section>
+
+<footer class="footer"><span>栖集空间 · 品牌规范 v1.0</span><span>1X = 8 px　·　全部几何由 design/tokens.json 驱动</span></footer>
+</div></body></html>

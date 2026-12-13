@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 19.8" width="160" height="158.4" role="img" aria-label="圆形裁切留白示意">
+  <title>圆形裁切：四向留白 2X</title><g fill="none">
+  <circle cx="9.6" cy="9.2" r="6" fill="#F3F6F5" stroke="#C9D3D4" stroke-width="0.06"/>
+  <circle cx="9.6" cy="9.2" r="6" fill="none" stroke="#C9764A" stroke-width="0.09" stroke-dasharray="0.6 0.35" opacity="0.9"/>
+  <circle cx="9.6" cy="9.2" r="4" fill="none" stroke="#5B6B6F" stroke-width="0.04" stroke-dasharray="0.25 0.3" opacity="0.8"/>
+  <path d="M 13.045 9.019 A 3.45 3.45 0 1 1 10.14 5.792" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.164" cy="6.891" r="0.55" fill="#0F2E33"/>
+  <path d="M 3.6 15.95 L 3.6 16.65 M 5.6 15.95 L 5.6 16.65 M 3.6 16.3 L 5.6 16.3" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="4.6" y="17.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 13.6 15.95 L 13.6 16.65 M 15.6 15.95 L 15.6 16.65 M 13.6 16.3 L 15.6 16.3" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="14.6" y="17.25" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">2X</text>
+  <path d="M 16.35 3.2 L 17.05 3.2 M 16.35 5.2 L 17.05 5.2 M 16.7 3.2 L 16.7 5.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.92" y="4.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 16.35 13.2 L 17.05 13.2 M 16.35 15.2 L 17.05 15.2 M 16.7 13.2 L 16.7 15.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.92" y="14.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 3.6 1.75 L 3.6 2.45 M 15.6 1.75 L 15.6 2.45 M 3.6 2.1 L 15.6 2.1" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="9.6" y="1.82" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">12X 容器</text>
+  <path d="M 2.15 5.2 L 2.85 5.2 M 2.15 13.2 L 2.85 13.2 M 2.5 5.2 L 2.5 13.2" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="2.72" y="9.45" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <text x="9.6" y="17.9" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.82" font-weight="600" text-anchor="middle" fill="#0F2E33">四向留白均为 2X：12X − 8X = 2X + 2X</text>
+  </g></svg>

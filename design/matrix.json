@@ -1,0 +1,126 @@
+{
+  "note": "首选/备选均取自六种组合（A–F）；圆形裁切场景仅允许纯图形 C，其备选为 C 的深底反白底色变体。",
+  "scenes": [
+    {
+      "id": "S01",
+      "scene": "官网顶栏",
+      "context": "桌面 Web，浅底，导航行高 64 px",
+      "size": "标志高 32–40 px",
+      "primary": "A",
+      "secondary": "E",
+      "reason": "顶栏横向空间充裕，A 的 8:10 构图中文字标与导航同基线，最省高度",
+      "altReason": "双语站点需要英文与中文同等权重时换 E"
+    },
+    {
+      "id": "S02",
+      "scene": "工作台导航（展开）",
+      "context": "左侧栏 240 px，浅底",
+      "size": "标志高 28 px",
+      "primary": "A",
+      "secondary": "D",
+      "reason": "240 px 侧栏恰好容纳 A 的 20X 宽，横向版与菜单左对齐",
+      "altReason": "侧栏收窄到 200 px 以下或纯单色印刷时用 D"
+    },
+    {
+      "id": "S03",
+      "scene": "工作台导航（折叠）",
+      "context": "图标态侧栏 64 px",
+      "size": "32×32 px",
+      "primary": "C",
+      "secondary": "A",
+      "reason": "折叠态只有 64 px 宽，纯图形不压缩字标，识别率最高",
+      "altReason": "悬停浮层或展开动画的起始帧可用 A"
+    },
+    {
+      "id": "S04",
+      "scene": "小程序启动页",
+      "context": "375×667 竖屏，品牌深底",
+      "size": "宽 96 px（12X）",
+      "primary": "B",
+      "secondary": "F",
+      "reason": "启动页竖向构图，B 的中轴线与页面中心线重合",
+      "altReason": "带活动主题时用 F，标语位替换为当期主题"
+    },
+    {
+      "id": "S05",
+      "scene": "小程序导航栏",
+      "context": "微信导航栏 44 px，白底",
+      "size": "标志高 24 px",
+      "primary": "D",
+      "secondary": "C",
+      "reason": "导航栏高度受限，D 的中文字标在 24 px 高时仍可读",
+      "altReason": "导航栏需要与其它图标同构时退到 C"
+    },
+    {
+      "id": "S06",
+      "scene": "社交账号与小程序头像（圆形裁切）",
+      "context": "圆形 96 px 容器，浅底或深底",
+      "size": "直径 96 px（12X）",
+      "primary": "C",
+      "secondary": "C",
+      "secondaryNote": "深底反白底色变体（组合代码同为 C）",
+      "reason": "圆形裁切只允许纯图形，字标会被圆边切掉；C 的圆形轮廓在裁切后不失真",
+      "altReason": "深色列表页用反白 C，同一几何、只换底色"
+    },
+    {
+      "id": "S07",
+      "scene": "名片",
+      "context": "90×54 mm 纸品，300 g",
+      "size": "宽 28 mm",
+      "primary": "A",
+      "secondary": "D",
+      "reason": "名片横向信息结构，A 与姓名、职务区左对齐形成一条视觉轴",
+      "altReason": "单色烫印或极简版面只保留 D"
+    },
+    {
+      "id": "S08",
+      "scene": "信纸",
+      "context": "A4 100 g 纸，页脚",
+      "size": "宽 24 mm",
+      "primary": "D",
+      "secondary": "A",
+      "reason": "页脚空间窄且常为单色印刷，D 无图形、最稳",
+      "altReason": "彩色页眉用 A，与正文左边界对齐"
+    },
+    {
+      "id": "S09",
+      "scene": "空间导视",
+      "context": "亚克力字牌，观看距离 3–5 m",
+      "size": "宽 ≥ 60 mm",
+      "primary": "C",
+      "secondary": "A",
+      "reason": "远距离以图形轮廓识别，C 的圆形在 5 m 外仍可辨",
+      "altReason": "入口主牌需要完整名称时用 A"
+    },
+    {
+      "id": "S10",
+      "scene": "活动背景板",
+      "context": "6×3 m 喷绘，观看距离 5 m+",
+      "size": "宽 ≥ 800 mm",
+      "primary": "F",
+      "secondary": "B",
+      "reason": "背景板要承载活动主题，F 自带标语位",
+      "altReason": "竖版易拉宝用 B，居中构图更稳"
+    },
+    {
+      "id": "S11",
+      "scene": "礼品物料",
+      "context": "马克杯 / 帆布袋曲面印刷",
+      "size": "宽 20–30 mm",
+      "primary": "C",
+      "secondary": "E",
+      "reason": "曲面印刷套色容错低，C 的圆形轮廓不依赖直线对齐",
+      "altReason": "礼盒平面正面可用 E 承载中英双语"
+    },
+    {
+      "id": "S12",
+      "scene": "邮件签名 / 文档页眉",
+      "context": "邮件 600 px 宽，白底",
+      "size": "宽 160 px",
+      "primary": "A",
+      "secondary": "D",
+      "reason": "邮件正文窄且多为浅底，A 在 160 px 内仍可读",
+      "altReason": "纯文本签名无法嵌图时用 D 的文字排版"
+    }
+  ]
+}

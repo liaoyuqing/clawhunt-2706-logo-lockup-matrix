@@ -1,0 +1,74 @@
+[
+  {
+    "code": "A",
+    "name": "横版（图形在左，中英文字标在右）",
+    "zhSize": 2.5,
+    "enSize": 1.25,
+    "gapMark": 2,
+    "gapZhEn": 0.5,
+    "enTracking": 0.14,
+    "align": "左对齐（字标基线与图形视觉中线对齐）",
+    "layout": "h",
+    "tagline": false
+  },
+  {
+    "code": "B",
+    "name": "竖版（图形在上，字标居中在下）",
+    "zhSize": 2.5,
+    "enSize": 1.25,
+    "gapMark": 2,
+    "gapZhEn": 0.75,
+    "enTracking": 0.14,
+    "align": "居中对齐（图形、中文、英文共轴线）",
+    "layout": "v",
+    "tagline": false
+  },
+  {
+    "code": "C",
+    "name": "纯图形",
+    "zhSize": 0,
+    "enSize": 0,
+    "gapMark": 0,
+    "gapZhEn": 0,
+    "enTracking": 0,
+    "align": "不适用的单图形",
+    "layout": "mark",
+    "tagline": false
+  },
+  {
+    "code": "D",
+    "name": "纯中文字标",
+    "zhSize": 2.5,
+    "enSize": 0,
+    "gapMark": 0,
+    "gapZhEn": 0,
+    "enTracking": 0,
+    "align": "左对齐（单行字标）",
+    "layout": "zh",
+    "tagline": false
+  },
+  {
+    "code": "E",
+    "name": "中英双语横版（中文在上、英文在下）",
+    "zhSize": 2.5,
+    "enSize": 1.5,
+    "gapMark": 2,
+    "gapZhEn": 1,
+    "enTracking": 0.18,
+    "align": "左对齐（中文与英文左端起齐）",
+    "layout": "h",
+    "tagline": false
+  },
+  {
+    "code": "F",
+    "name": "带标语版（标语用占位文字「标语占位」）",
+    "zhSize": 2.5,
+    "enSize": 1.25,
+    "gapMark": 2,
+    "gapZhEn": 0.5,
+    "enTracking": 0.14,
+    "align": "左对齐（标语随字标左端起齐）",
+    "layout": "h",
+    "tagline": true
+  }
+]

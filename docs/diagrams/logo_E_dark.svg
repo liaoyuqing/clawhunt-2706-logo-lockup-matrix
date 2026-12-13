@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 8" width="160" height="64" role="img" aria-label="栖集空间 标志组合 E 中英双语横版（中文在上、英文在下）">
+  <title>栖集空间 标志组合 E</title>
+  <desc>组合 E：中英双语横版（中文在上、英文在下）；1X = 8 px（本文件 viewBox 以 X 为单位）。</desc>
+  <g id="logo-E" fill="none">
+  <path d="M 7.445 3.819 A 3.45 3.45 0 1 1 4.54 0.592" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="6.564" cy="1.691" r="0.55" fill="#FFFFFF"/>
+  <text x="10" y="3.55" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#FFFFFF">栖集空间</text>
+  <text x="10" y="6.17" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="1.5" font-weight="700" text-anchor="start" letter-spacing="0.27" textLength="10" lengthAdjust="spacing" fill="rgba(255,255,255,0.86)">QIJI SPACE</text>
+  </g>
+</svg>

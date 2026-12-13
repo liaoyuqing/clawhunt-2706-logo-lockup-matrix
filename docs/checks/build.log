@@ -1,0 +1,6 @@
+﻿== node src/build.mjs ==
+built: 6 logo svg, 8 misuse svg, board.html, figma/plugin-data.json
+EXIT=0
+== node figma/build.mjs ==
+figma/code.js 已生成：85177 字节
+EXIT=0

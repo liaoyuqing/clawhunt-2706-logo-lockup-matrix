@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-13T14:49:45.185Z",
+  "unitX": 8,
+  "combos": [
+    {
+      "code": "A",
+      "file": "logo_A_fullcolor.svg",
+      "width": 20,
+      "height": 8,
+      "px": [
+        160,
+        64
+      ],
+      "minPx": 96,
+      "minMm": 28.8,
+      "ratio": "8 : 10"
+    },
+    {
+      "code": "B",
+      "file": "logo_B_fullcolor.svg",
+      "width": 10,
+      "height": 14.5,
+      "px": [
+        80,
+        116
+      ],
+      "minPx": 48,
+      "minMm": 14.4,
+      "ratio": "8 : 10"
+    },
+    {
+      "code": "C",
+      "file": "logo_C_fullcolor.svg",
+      "width": 8,
+      "height": 8,
+      "px": [
+        64,
+        64
+      ],
+      "minPx": 24,
+      "minMm": 8,
+      "ratio": "1 : 1（单图形）"
+    },
+    {
+      "code": "D",
+      "file": "logo_D_fullcolor.svg",
+      "width": 10,
+      "height": 2.5,
+      "px": [
+        80,
+        20
+      ],
+      "minPx": 48,
+      "minMm": 14.4,
+      "ratio": "10 : 1（单字标）"
+    },
+    {
+      "code": "E",
+      "file": "logo_E_fullcolor.svg",
+      "width": 20,
+      "height": 8,
+      "px": [
+        160,
+        64
+      ],
+      "minPx": 96,
+      "minMm": 28.8,
+      "ratio": "8 : 10"
+    },
+    {
+      "code": "F",
+      "file": "logo_F_fullcolor.svg",
+      "width": 20,
+      "height": 8,
+      "px": [
+        160,
+        64
+      ],
+      "minPx": 96,
+      "minMm": 28.8,
+      "ratio": "8 : 10"
+    }
+  ],
+  "scenes": 12,
+  "misuse": 8,
+  "files": [
+    "logo_A_fullcolor.svg",
+    "logo_B_fullcolor.svg",
+    "logo_C_fullcolor.svg",
+    "logo_D_fullcolor.svg",
+    "logo_E_fullcolor.svg",
+    "logo_F_fullcolor.svg"
+  ]
+}

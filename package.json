@@ -1,0 +1,14 @@
+{
+  "name": "clawhunt-2706-logo-lockup-matrix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2706 会员空间平台标志六种组合与使用场景矩阵（SVG 资产 + 规范页 + Figma 组件）",
+  "scripts": {
+    "build": "node src/build.mjs && node figma/build.mjs",
+    "verify": "node tests/verify.mjs",
+    "render": "python tools/render.py",
+    "measure": "python tools/measure_circle.py",
+    "all": "npm run build && npm run verify && npm run render && npm run measure"
+  }
+}

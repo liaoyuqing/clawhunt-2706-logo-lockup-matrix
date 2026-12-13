@@ -1,0 +1,15 @@
+{
+  "name": "2706 Logo Lockup Matrix Builder",
+  "id": "clawhunt-2706-logo-lockup-matrix-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

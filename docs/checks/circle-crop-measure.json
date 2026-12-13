@@ -1,0 +1,42 @@
+{
+  "source": "docs/screenshots/circle-crop@2x.png",
+  "scale": "2x（Playwright device_scale_factor=2）",
+  "unit_px": 23.938,
+  "mark_px": {
+    "w": 191,
+    "h": 192,
+    "bbox": [
+      135,
+      125,
+      326,
+      317
+    ]
+  },
+  "disc_px": {
+    "w": 288.0,
+    "h": 288.0,
+    "edges": {
+      "left": 86.5,
+      "right": 374.5,
+      "top": 77.0,
+      "bottom": 365.0
+    }
+  },
+  "margins_px": {
+    "left": 48.5,
+    "right": 48.5,
+    "top": 48.0,
+    "bottom": 48.0
+  },
+  "margins_in_X": {
+    "left": 2.026,
+    "right": 2.026,
+    "top": 2.005,
+    "bottom": 2.005
+  },
+  "expected_margin_X": 2.0,
+  "expected_margin_px": 47.88,
+  "spread_px": 0.5,
+  "tolerance_px": 4,
+  "pass": true
+}

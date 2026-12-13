@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 17.4" width="216" height="139.2" role="img" aria-label="图形构成栅格">
+  <title>图形构成（8X 栅格）</title><g fill="none">
+  <path d="M 6.4 4.4 V 12.4 M 6.4 4.4 H 14.4 M 7.4 4.4 V 12.4 M 6.4 5.4 H 14.4 M 8.4 4.4 V 12.4 M 6.4 6.4 H 14.4 M 9.4 4.4 V 12.4 M 6.4 7.4 H 14.4 M 10.4 4.4 V 12.4 M 6.4 8.4 H 14.4 M 11.4 4.4 V 12.4 M 6.4 9.4 H 14.4 M 12.4 4.4 V 12.4 M 6.4 10.4 H 14.4 M 13.4 4.4 V 12.4 M 6.4 11.4 H 14.4 M 14.4 4.4 V 12.4 M 6.4 12.4 H 14.4 " stroke="#C9D3D4" stroke-width="0.04" fill="none"/>
+  <rect x="6.4" y="4.4" width="8" height="8" fill="none" stroke="#C9D3D4" stroke-width="0.08" stroke-dasharray="0.4 0.3"/>
+  <path d="M 13.845 8.219 A 3.45 3.45 0 1 1 10.94 4.992" fill="none" stroke="#0F2E33" stroke-width="1.1" stroke-linecap="round"/>
+  <circle cx="12.964" cy="6.091" r="0.55" fill="#0F2E33"/>
+  <path d="M 6.4 13.05 L 6.4 13.75 M 14.4 13.05 L 14.4 13.75 M 6.4 13.4 L 14.4 13.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="10.4" y="14.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">8X</text>
+  <path d="M 4.75 4.4 L 5.45 4.4 M 4.75 12.4 L 5.45 12.4 M 5.1 4.4 L 5.1 12.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.32" y="8.65" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">8X</text>
+  <path d="M 15.55 4.4 L 16.25 4.4 M 15.55 12.4 L 16.25 12.4 M 15.9 4.4 L 15.9 12.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="16.12" y="8.65" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">外径 4X</text>
+  <text x="0.4" y="2.4" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="1" font-weight="600" fill="#0F2E33">图形构成 · 8X 栅格</text>
+  <text x="0.4" y="15.1" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.82" fill="#0F2E33">环 3.45X · 描边 1.1X · 缺口 78° · 节点 ⌀1.1X</text>
+  <text x="0.4" y="16.4" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="0.78" fill="#5B6B6F">外径 = 3.45X + 0.55X = 4.00X，图形外接圆半径恰为 4X</text>
+  </g></svg>

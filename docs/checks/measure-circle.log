@@ -1,0 +1,7 @@
+﻿== python tools/measure_circle.py ==
+unit X = 23.938 px, mark = 191.00 x 192.00 px, container = 288.00 x 288.00 px
+margins L/R/T/B = 48.50/48.50/48.00/48.00 px
+margins in X   = 2.026/2.026/2.005/2.005 (expect 2.000)
+spread = 0.50 px (tol 4 px)
+PASS 四向留白一致
+EXIT=0

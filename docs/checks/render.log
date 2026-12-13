@@ -1,0 +1,20 @@
+﻿== python tools/render.py ==
+rendered: 17
+ - logo_A@2x.png
+ - logo_B@2x.png
+ - logo_C@2x.png
+ - logo_D@2x.png
+ - logo_E@2x.png
+ - logo_F@2x.png
+ - circle-crop@2x.png
+ - circle-crop-dark@2x.png
+ - mark-grid@2x.png
+ - 02-page-s01.png
+ - 02-page-s02.png
+ - 02-page-s03.png
+ - 02-page-s04.png
+ - 02-page-s05.png
+ - 02-page-s06.png
+ - 02-page-s07.png
+ - spec/2706-logo-spec.pdf
+EXIT=0

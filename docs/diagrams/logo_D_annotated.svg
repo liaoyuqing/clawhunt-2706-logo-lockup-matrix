@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22.5 14.5" width="180" height="116" role="img" aria-label="标志组合 D 间距标注">
+  <title>标志组合 D 间距标注（X 单位）</title>
+  <g fill="none">
+  <rect x="4" y="3.5" width="14" height="6.5" fill="none" stroke="#C9D3D4" stroke-width="0.05" stroke-dasharray="0.5 0.35"/>
+  <text x="6" y="7.55" font-family='"Source Han Sans SC","Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif' font-size="2.5" font-weight="600" text-anchor="start" letter-spacing="0.05" textLength="10" lengthAdjust="spacing" fill="#0F2E33">栖集空间</text>
+  <path d="M 4.95 3.5 L 5.65 3.5 M 4.95 5.5 L 5.65 5.5 M 5.3 3.5 L 5.3 5.5" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="5.52" y="4.75" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" fill="#5B6B6F">2X</text>
+  <path d="M 6 11.05 L 6 11.75 M 16 11.05 L 16 11.75 M 6 11.4 L 16 11.4" stroke="#5B6B6F" stroke-width="0.06" fill="none"/>
+  <text x="11" y="12.35" font-family='"Inter","Helvetica Neue",Arial,sans-serif' font-size="0.72" font-weight="600" text-anchor="middle" fill="#5B6B6F">10X</text>
+  </g>
+</svg>
