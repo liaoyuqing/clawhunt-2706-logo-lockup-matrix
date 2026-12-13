@@ -14,7 +14,7 @@
 | `docs/diagrams/*.svg` | 间距标注图（A–F 各一）、图形栅格图、圆形裁切图（浅底/深底）、8 条误用示例 |
 | `docs/screenshots/*.png` | 2x 渲染截图：六组合、圆形裁切、栅格、规范页 7 节，以及 Figma 页面实拍 |
 | `docs/checks/*.log`, `docs/checks/circle-crop-measure.json` | 实跑日志与像素实测结果（AC4 证据） |
-| `spec/2706-logo-spec.pdf` | 规范页 PDF（A4 横向，7 节） |
+| `spec/2706-logo-spec.pdf` | 规范页 PDF（11 页，A4 横向 841.92×594.96 pt，1,152,911 字节） |
 | `board.html` | 规范页源文件（1440 宽，可直接浏览器打开） |
 | `figma/` | Figma 插件：一键在 Figma 里生成「02 标志组合」页面（AC1） |
 | `src/`, `tests/`, `tools/` | 生成器、断言测试、渲染与测量脚本 |
