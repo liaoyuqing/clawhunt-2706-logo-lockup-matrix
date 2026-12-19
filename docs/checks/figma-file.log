@@ -1,0 +1,66 @@
+== openpencil 0.18.0 info/tree/eval：2706-logo-lockup-matrix.fig ==
+bytes: 266201
+sha256: 2450d3bbff0be9edb25b0b9a4c04d8cc80646847d4a106e55f5a4b4ac492834a
+pages: 1 [02 标志组合]
+totalNodes: 338
+types: {"TEXT":225,"RECTANGLE":59,"FRAME":10,"VECTOR":12,"ELLIPSE":14,"COMPONENT_SET":6,"COMPONENT":12}
+fonts: ["Noto Sans SC"]
+PASS 仅 1 页「02 标志组合」
+PASS COMPONENT_SET = 6（实际 6）
+PASS COMPONENT = 12（实际 12）
+PASS 组件集名称 A–F 齐全
+PASS 标志组合/A 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/A 两个变体各含 1 个 VECTOR「图形/环」
+INFO 标志组合/A xy=80,950 size=1312x288 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
+PASS 标志组合/B 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/B 两个变体各含 1 个 VECTOR「图形/环」
+INFO 标志组合/B xy=1440,950 size=832x444 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
+PASS 标志组合/C 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/C 两个变体各含 1 个 VECTOR「图形/环」
+INFO 标志组合/C xy=80,1460 size=736x288 variants=背景=浅底[6 子节点, TEXT 3] ; 背景=深底[6 子节点, TEXT 3]
+PASS 标志组合/D 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/D 为纯中文字标，无环形（符合设计）
+INFO 标志组合/D xy=1440,1460 size=832x156 variants=背景=浅底[4 子节点, TEXT 3] ; 背景=深底[4 子节点, TEXT 3]
+PASS 标志组合/E 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/E 两个变体各含 1 个 VECTOR「图形/环」
+INFO 标志组合/E xy=80,1814 size=1312x288 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
+PASS 标志组合/F 含 背景=浅底 / 背景=深底 2 个变体
+PASS 标志组合/F 两个变体各含 1 个 VECTOR「图形/环」
+INFO 标志组合/F xy=1440,1814 size=1312x288 variants=背景=浅底[12 子节点, TEXT 9] ; 背景=深底[12 子节点, TEXT 9]
+PASS 根级 VECTOR 残渣 = 0（实际 0）
+PASS VECTOR 总数 = 12（实际 12）
+PASS 10 个变体内 VECTOR：A/B/C/E/F 各 2 个变体（实际 10）
+PASS 其余 2 个 VECTOR 在规范图 01 栅格 / 04 圆形裁切 内
+VECTOR page/01 栅格/图形/环
+VECTOR page/04 圆形裁切/图形/环
+VECTOR page/标志组合/A/背景=浅底/图形/环
+VECTOR page/标志组合/A/背景=深底/图形/环
+VECTOR page/标志组合/B/背景=浅底/图形/环
+VECTOR page/标志组合/B/背景=深底/图形/环
+VECTOR page/标志组合/C/背景=浅底/图形/环
+VECTOR page/标志组合/C/背景=深底/图形/环
+VECTOR page/标志组合/E/背景=浅底/图形/环
+VECTOR page/标志组合/E/背景=深底/图形/环
+VECTOR page/标志组合/F/背景=浅底/图形/环
+VECTOR page/标志组合/F/背景=深底/图形/环
+PASS 组合说明 A–F 共 6 条
+PASS 6 个组件集包围盒互不重叠
+PASS 两列排版：左列 3 个（x=80）/ 右列 3 个（x=1440）
+PASS 组合说明在对应组件集下方 16 px 同列对齐
+PASS eval 几何读取 6 组件集 + 6 说明
+SET 标志组合/A x=80 y=950 w=1312 h=288
+SET 标志组合/B x=1440 y=950 w=832 h=444
+SET 标志组合/C x=80 y=1460 w=736 h=288
+SET 标志组合/D x=1440 y=1460 w=832 h=156
+SET 标志组合/E x=80 y=1814 w=1312 h=288
+SET 标志组合/F x=1440 y=1814 w=1312 h=288
+NOTE 组合说明/A x=80 y=1254 w=720 h=26
+NOTE 组合说明/B x=1440 y=1410 w=720 h=26
+NOTE 组合说明/C x=80 y=1764 w=720 h=26
+NOTE 组合说明/D x=1440 y=1632 w=720 h=26
+NOTE 组合说明/E x=80 y=2118 w=720 h=26
+NOTE 组合说明/F x=1440 y=2118 w=720 h=26
+---- fig check ----
+PASS 25 / FAIL 0
+ALL FIG CHECKS PASSED
+EXIT=0

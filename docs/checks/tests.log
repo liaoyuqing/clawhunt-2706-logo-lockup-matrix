@@ -1,4 +1,4 @@
-﻿== node tests/verify.mjs ==
+== node tests/verify.mjs ==
 PASS  存在 logo_A_fullcolor.svg
 PASS  logo_A_fullcolor.svg 以 <svg 开头
 PASS  logo_A_fullcolor.svg 无 [object Object]

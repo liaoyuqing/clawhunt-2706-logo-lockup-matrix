@@ -13,10 +13,11 @@
 | `design/matrix.json` | 12 个使用场景 × 首选／备选组合（AC2） |
 | `docs/diagrams/*.svg` | 间距标注图（A–F 各一）、图形栅格图、圆形裁切图（浅底/深底）、8 条误用示例 |
 | `docs/screenshots/*.png` | 2x 渲染截图：六组合、圆形裁切、栅格、规范页 7 节，以及 Figma 页面实拍 |
-| `docs/checks/*.log`, `docs/checks/circle-crop-measure.json` | 实跑日志与像素实测结果（AC4 证据） |
+| `docs/checks/*.log`, `docs/checks/circle-crop-measure.json` | 实跑日志（构建、插件、测试、渲染、Figma 源文件结构校验）与像素实测结果（AC4 证据） |
 | `spec/2706-logo-spec.pdf` | 规范页 PDF（11 页，A4 横向 841.92×594.96 pt，1,152,911 字节） |
 | `board.html` | 规范页源文件（1440 宽，可直接浏览器打开） |
-| `figma/` | Figma 插件：一键在 Figma 里生成「02 标志组合」页面（AC1） |
+| `figma/2706-logo-lockup-matrix.fig` | Figma 源文件（266,201 字节）：1 页「02 标志组合」，6 个组件集「标志组合/A–F」，每个组件集含「背景=浅底」「背景=深底」2 个变体，组件内带以 X 计的间距标注（AC1） |
+| `figma/` | Figma 插件源码与构建脚本：在 Figma 里一键重建同名页面（6 个组合用 `combineAsVariants()` 生成组件集，共 12 个变体；AC1） |
 | `src/`, `tests/`, `tools/` | 生成器、断言测试、渲染与测量脚本 |
 
 ## 2. 依赖与版本（本机实测）
@@ -48,7 +49,7 @@ python tools/measure_circle.py   # 像素实测圆形裁切四向留白，写 do
 
 ```
 built: 6 logo svg, 8 misuse svg, board.html, figma/plugin-data.json
-figma/code.js 已生成：85177 字节
+figma/code.js 已生成：86370 字节
 PASS 76 / FAIL 0
 ALL CHECKS PASSED
 margins in X = 2.026/2.026/2.005/2.005 (expect 2.000)   spread = 0.50 px   PASS
@@ -58,10 +59,12 @@ margins in X = 2.026/2.026/2.005/2.005 (expect 2.000)   spread = 0.50 px   PASS
 
 ### AC1 · Figma 页面中存在六种组合的组件，每个组件以 X 标注元素间距
 
-- 组件：`figma/code.js` 逐个 `createComponent()`，命名 `标志组合/A／浅底` … `标志组合/F／深底`（6 组合 × 浅底/深底 = 12 个组件；每个组件 576×288 等，按 300% 展示，1X = 24 px）。
-- 每个组件内含：2X 安全空间虚线框、"2X 安全空间"、图形↔字标 2X、中文↔英文 0.5X/0.75X/1X、图形 8X、组合总宽 20X（竖版 10X×14.5X 另标）。
-- 复现：Figma 桌面版 → Plugins → Development → **2706 Logo Lockup Matrix Builder** → 生成页面「02 标志组合」。
-- 证据：`docs/screenshots/figma-page-02.png`（整页）、`docs/screenshots/figma-component-A.png`（组件 A 放大，可见 2X/0.5X/8X/20X 标注与 W576×H288）。
+- 源文件：`figma/2706-logo-lockup-matrix.fig`（266,201 字节，1 页「02 标志组合」），可直接在 Figma 中打开查看，无需先运行插件。
+- 组件：6 个组件集 `标志组合/A` … `标志组合/F`，每个组件集含 `背景=浅底`、`背景=深底` 2 个变体（6 组合 × 2 背景 = 12 个组件）。插件里由 `figma.combineAsVariants()` 把每个组合的浅/深底两个组件合并为组件集，组件名即变体属性 `背景=浅底` / `背景=深底`。
+- 每个变体内含：2X 安全空间虚线框、"2X 安全空间"、图形↔字标 2X、中文↔英文 0.5X/0.75X/1X、图形 8X、组合总宽 20X（竖版 10X×14.5X 另标）；间距标注都是组件内部节点，随组件缩放。每个变体按 300% 展示，1X = 24 px。
+- 布局：A/C/E 在左列（x=80），B/D/F 在右列（x=1440），行 y=950/1460/1814；「组合说明/X」移到对应组件集下方，浅底/深底两个变体横向并排，消除原先 12 个组件横向排布时的重叠。
+- 复现：Figma 桌面版 → Plugins → Development → **2706 Logo Lockup Matrix Builder** → 重建页面「02 标志组合」；或直接把 `figma/2706-logo-lockup-matrix.fig` 导入 Figma 查看。
+- 证据：`figma/2706-logo-lockup-matrix.fig`；`docs/checks/figma-file.log`（结构解析：1 页、6 个 COMPONENT_SET、12 个 COMPONENT、12 个 VECTOR 全部在变体与图形内、根级 0 残渣）；`docs/checks/build.log`；`docs/screenshots/figma-page-02.png`（整页）、`docs/screenshots/figma-component-A.png`（组件 A 放大，可见 2X/0.5X/8X/20X 标注与 W576×H288）。
 
 ### AC2 · 使用场景矩阵 ≥10 个场景，每个场景给出首选与备选
 
@@ -84,12 +87,13 @@ margins in X = 2.026/2.026/2.005/2.005 (expect 2.000)   spread = 0.50 px   PASS
 
 ## 5. Figma 插件复现步骤
 
-1. Figma 桌面版（Free 计划即可）新建 Design 文件。
-2. `node figma/build.mjs` 生成 `figma/code.js`。
-3. Plugins → Development → Import plugin from manifest… → 选 `figma/manifest.json`。
+1. 直接查看：Figma 桌面版 File → Import…（或把 `.fig` 拖入），选 `figma/2706-logo-lockup-matrix.fig`，打开页面「02 标志组合」。
+2. 用插件重建：Figma 桌面版（Free 计划即可）新建 Design 文件。
+3. `node figma/build.mjs` 生成 `figma/code.js`。
+4. Plugins → Development → Import plugin from manifest… → 选 `figma/manifest.json`。
    （自动化环境也可写入 `%APPDATA%\Figma\settings.json` 的 `localFileExtensions`，见 `tools/register-plugin.cjs`。）
-4. 运行插件，等待 20–40 秒，页面「02 标志组合」生成完毕，插件弹窗回报：`顶层节点 170，组件 12`。
-5. 全选后 `Shift+2` 可放大查看任一组合的 X 标注。
+5. 运行插件，等待 20–40 秒，页面「02 标志组合」生成完毕，插件弹窗回报：`顶层节点 164，组件集 6/6（变体 12）`。
+6. 全选后 `Shift+2` 可放大查看任一组件集及其浅底/深底变体的 X 标注。
 
 ## 6. 设计要点
 
@@ -106,5 +110,6 @@ margins in X = 2.026/2.026/2.005/2.005 (expect 2.000)   spread = 0.50 px   PASS
 ## 8. 已知边界
 
 - Figma 页面为"规范展示页"（300% 比例，1X = 24 px）；置入实际版面请按 1X = 8 px 缩放实例。
-- Figma 文件托管在交付账号的 Drafts 中（文件名「2706 会员空间平台 · 标志组合规范」），仓库内提供可一键重建的插件源码与整页截图。
+- 仓库提供 Figma 源文件 `figma/2706-logo-lockup-matrix.fig`（1 页、6 个组件集 × 2 个背景变体）。它由仓库插件源码经 OpenPencil 0.18.0 的 Figma Plugin API 兼容运行时生成：该运行时的 `vectorPaths` 不解析 SVG 弧命令 `A`，生成时把环形的弧路径替换为等价三次贝塞尔（仅影响 `.fig` 生成；仓库内 Figma 原生插件仍用弧路径，Figma 直接支持）。校验方式为结构解析（`docs/checks/figma-file.log`），未在 Figma Desktop 中实际打开验证。
+- 仓库内的 Figma 插件源码（`figma/src/plugin.js` → `figma/code.js`）与 `.fig` 同源：`node figma/build.mjs` 重新生成 `code.js` 后，运行插件得到同样的 6 个组件集 × 2 个变体。
 - 渲染依赖本机 Chromium；无网络环境下需预先 `python -m playwright install chromium`。

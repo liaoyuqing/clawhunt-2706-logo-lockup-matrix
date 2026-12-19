@@ -122,11 +122,12 @@ async function main() {
   }
 
   const created = [], failed = [];
+  const bySet = {};
   for (const s of DATA.sets) {
     s.variants.forEach((v, vi) => {
       try {
         const c = figma.createComponent();
-        c.name = s.name + "／" + String(v.name).replace("背景=", "");
+        c.name = String(v.name);
         c.resize(v.w, v.h);
         c.fills = v.fill ? [solid(v.fill)] : [];
         c.clipsContent = false;
@@ -136,14 +137,47 @@ async function main() {
         });
         c.x = s.x + vi * (v.w + 160);
         c.y = s.y;
-        created.push(c.name);
+        created.push(c);
+        (bySet[s.name] = bySet[s.name] || []).push(c);
       } catch (e) {
         failed.push(s.name + " " + v.name + ": " + e.message);
       }
     });
   }
+  const sets = [];
+  for (const s of DATA.sets) {
+    const comps = bySet[s.name] || [];
+    if (!comps.length) continue;
+    try {
+      const set = figma.combineAsVariants(comps, page);
+      set.name = s.name;
+      sets.push(set);
+    } catch (e) { failed.push(s.name + " 组件集: " + e.message); }
+  }
+  // 02 节改为两列排版：每行两个组件集，说明随对应组件集底部移动，避免浅/深变体横向重叠。
+  const layout = [["A", "B"], ["C", "D"], ["E", "F"]];
+  let layoutY = 950;
+  for (const row of layout) {
+    let rowBottom = layoutY;
+    row.forEach((letter, index) => {
+      const set = sets.find((item) => item.name === "标志组合/" + letter);
+      if (!set) return;
+      set.x = index === 0 ? 80 : 1440;
+      set.y = layoutY;
+      const note = page.children.find((n) => n.name === "组合说明/" + letter);
+      if (note) {
+        note.x = set.x;
+        note.y = set.y + set.height + 16;
+        rowBottom = Math.max(rowBottom, note.y + note.height);
+      } else {
+        rowBottom = Math.max(rowBottom, set.y + set.height);
+      }
+    });
+    layoutY = rowBottom + 24;
+  }
 
-  const msg = "页面「" + DATA.page + "」：顶层节点 " + page.children.length + "，组件集 " + created.length + "/" + DATA.sets.length +
+  const variantCount = created.filter((c) => c.parent && c.parent.type === "COMPONENT_SET").length;
+  const msg = "页面「" + DATA.page + "」：顶层节点 " + page.children.length + "，组件集 " + sets.length + "/" + DATA.sets.length + "（变体 " + variantCount + "）" +
     (problems.length ? "；节点问题 " + problems.length + " 例：" + problems.slice(0, 6).join(" | ") : "") +
     (failed.length ? "；组件问题：" + failed.join(" | ") : "");
   figma.viewport.scrollAndZoomIntoView([page.children[0] || page]);
