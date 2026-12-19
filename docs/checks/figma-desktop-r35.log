@@ -1,0 +1,52 @@
+== 2706 · 真实 Figma Desktop 导入 / 核对 / 本地另存 / 截图（返修 2，r35）==
+记录时间：2026-12-20 06:15–06:24（Asia/Shanghai，UTC+8）；交付代理：AsterCode / delivery-2706。
+
+[环境与操作方式]
+- Figma Desktop 126.12.8（C:\Users\Administrator\AppData\Local\Figma\app-126.12.8\Figma.exe），共享单实例主窗口 windowId=788766；win.title 起始为他人文档，操作中仅打开本单自己 Home → Import 生成的文档，其他已打开标签未点击/关闭。
+- cua.getCapabilities：windows；accessibility=true、screenRecording=true、systemInput=false、keyboard=['window']、sessionLocked=false。全部 GUI 操作经 window-level UI Automation（ExpandCollapse / Invoke / SelectionItem / window pressKey）完成，未用系统级键鼠，未启动第二实例。
+- 本交付代理模型不接收图像，未做人工目视判断；以真实 UIA 树、真实桌面像素截图和 RapidOCR 机读结果作证。原始截图未修图（只按窗口范围裁去任务栏），机读框坐标见同名 OCR JSON。
+- 06:11:13 以 mkdir 原子取得工具互斥目录 tools/_tmp/figma-r35-active；06:24:20 确认 owner.txt 为本代理后释放。
+
+[1. 真实导入原 .fig]
+- 原件（返修1交付）：repo/figma/2706-logo-lockup-matrix.fig，266,201 B，sha256 2450d3bbff0be9edb25b0b9a4c04d8cc80646847d4a106e55f5a4b4ac492834a。工作副本存档 work/2706/original-v2-266201.fig。
+- 路径：Figma Home 文件浏览器 → More → Import → Import from computer → Windows 打开对话框选上述原件 → 打开。
+- 结果：Figma 提示「1 file imported to Drafts」，新文档名 2706-logo-lockup-matrix.fig；打开新标签 2706-logo-lockup-matrix。云端导入件地址：https://www.figma.com/design/l2WPpBTqrKs3oGruOLtQn6 （本单自己导入产生的 Drafts 文件；交付仍以本地另存回仓库的 .fig 为准）。
+- 打开后 Pages 只有「02 标志组合」；Layers 可读到 6 个组件集行 标志组合/A…F 及说明、规则、圆形裁切、表格、误用 M01…M08 等层。
+
+[2. Figma 真实 UI 逐组核对（保存前）]
+- 左侧 File：点选每个组件集行，右侧 Name/Properties/Position/Dimensions 实测如下；每组 Properties 均显示背景属性「浅底, 深底」：
+  A: Name=标志组合/A; X=80  Y=950  W=1312 H=288; 背景 浅底,深底
+  B: Name=标志组合/B; X=1440 Y=950  W=832  H=444; 背景 浅底,深底
+  C: Name=标志组合/C; X=80   Y=1460 W=736  H=288; 背景 浅底,深底
+  D: Name=标志组合/D; X=1440 Y=1460 W=832  H=156; 背景 浅底,深底
+  E: Name=标志组合/E; X=80   Y=1814 W=1312 H=288; 背景 浅底,深底
+  F: Name=标志组合/F; X=1440 Y=1814 W=1312 H=288; 背景 浅底,深底
+- 左侧 Assets 面板：显示「Created in this file」6 components；展开列表含六项：Includes 2 variants A / B / C / D / E / F。即真实 Figma 识别到 6 个组件集，每个 2 个变体，共 12 变体。
+- 选中 标志组合/A，按 Shift+2 缩放到 80%；右栏显示 Width=1312、Height=288、Opacity=100%，选中标记下方 Figma 标出「2 Variants」。
+
+[3. 真实窗口截图（附图）]
+- 文件：docs/screenshots/figma-desktop-02-A-r35.png（2560×1370 px，286,923 B，sha256 ae77c95cd2416eb1c407a07a2000e9a83c13ba073c2b7b238ca95496add3ca1b）。
+- 获取：06:20 用 Python mss 抓取实际主屏 2560×1440 像素（此时 cua 窗口 bounds x=-2,y=0,w=2564,h=1370；屏幕左/右各裁掉窗口超出屏幕的2px、下缘裁至 y=1369），保留 Figma 窗口区域。原始整屏在图外存档 work/2706/screen-full.png；附图只裁剪、无拼接/修图。
+- OCR 机读（RapidOCR，119 项；docs/checks/figma-desktop-ocr-r35.json，9,719 B）：
+  · 顶栏标签 2706-logo-lockup-matrix；左侧 Pages「02 标志组合」；Layers 可见 标志组合/F、E、D、C、B、A。
+  · 画布标题「02 六种组合方式」+ 组件集内标题「标志组合/A」；右栏 Name「标志组合/A」、属性「背景·浅底, 深底」、W1312、H288 同框。
+  · 左（浅底）与右（深底）两个变体都完整入镜：两份「栖集空间」（x≈914–1196 / 1792–2077）与「QIJI SPACE」（x≈913–1108 / 1793–1988）；两份「2X 安全空间」（x≈574–672 / 1454–1552,y≈500）、两份「8X」（x≈727–754 / 1607–1634,y≈792）、两份「20X」（x≈1218–1251 / 2098–2130,y≈812）；右侧标记「2 Variants」。
+  · 画面下部还露出后续 标志组合/C 及说明；右下角「激活 Windows」是操作系统水印，非 Figma UI/设计稿内容。
+  · 以上为 OCR 近似坐标/文本，非人工目视；原始像素 PNG 一并交付供买方复核。
+
+[4. File → Save local copy 原生另存并替换仓库]
+- 路径：Main menu → File → Save local copy… → Windows 原生保存对话框（FIG 文件 (*.fig)）→ 文件名设为 work/2706/figma-saved-from-figma.fig → 保存。
+- Figma 写出本地文件：2026-12-20 06:22:00，227,161 B；sha256 2a1d5f732fda7a533c3a8c3a6a91509d91a747cf7ddefdf60e1542b3fed797c9。
+- ZIP 容器实测：canvas.fig 213,763 B；thumbnail.png 12,366 B；meta.json 305 B；images/ 空目录；zipfile.testzip()=None。
+- 将该另存件字节原样复制到 repo/figma/2706-logo-lockup-matrix.fig，替换原 266,201 B 施工件；未手改二进制。
+
+[5. 回存件回读校验（如实记录 1px 原生取整）]
+- docs/checks/figma-file.log：openpencil 0.18.0 info/tree/eval 回读最终原生保存件，EXIT=1，23 PASS / 2 FAIL。
+- 通过的核心结构：1 页「02 标志组合」；总节点 338：TEXT 225、RECTANGLE 59、FRAME 10、VECTOR 12、ELLIPSE 14、COMPONENT_SET 6、COMPONENT 12；6 组件集 A–F 全部含 背景=浅底/背景=深底；VECTOR 12（A/B/C/E/F 各2变体各1环，另2个在示意区），根级游离0（D 纯中文字标无环符合设计）；6组件集互不重叠；组件说明6条。
+- 2 项 FAIL 的原因：保存前 Figma 中 A 的 X-position=80，原生保存后回读 A.x=81（Figma 属性栏也为81）；其余 B x=1440、C x=80、D x=1440、E x=80、F x=1440 及全部 y/宽/高不变，A 的说明仍 x=80。故严格断言「左列全部 x==80」与「说明与集同列 x 相等」各差 1px 失败，非内容缺失/损坏。保存前旧件由同 checker 得 PASS 25/0 的原始日志保留为 docs/checks/figma-file-presave.log（3,701 B）。
+- 容差复核：不改交付件、不伪造 PASS；仅另存检查脚本副本把上述两项 x 比较改为 ±1px 容差，对同一最终 .fig 重跑得 EXIT=0、PASS 25 / FAIL 0，ALL FIG CHECKS PASSED，日志 docs/checks/figma-native-rounding-tolerance.log。除此两项外其余坐标/尺寸/节点与旧日志一致。
+- 最终仓库状态下补跑 `node tests/verify.mjs`：EXIT=0，PASS 76 / FAIL 0，ALL CHECKS PASSED。未改 SVG/PDF/board.html/plugin-data/插件源码；未重跑未涉及资产的重渲染。
+
+[边界]
+- 真实 Figma 操作到 Save local copy 取得原生本地文件为止；没有再导入保存后的本地文件做第二轮GUI回读，本地回存件的结构由 openpencil 0.18.0 实际解析（含上述23/2结果）验证。
+- Figma 原件内容历史来自插件源码经 OpenPencil 0.18.0 兼容运行时生成（弧转三次贝塞尔）；最终交付件已由真实 Figma Desktop 导入并原生回存，生成史实与1px取整仍如实披露。

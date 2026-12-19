@@ -1,6 +1,6 @@
 == openpencil 0.18.0 info/tree/eval：2706-logo-lockup-matrix.fig ==
-bytes: 266201
-sha256: 2450d3bbff0be9edb25b0b9a4c04d8cc80646847d4a106e55f5a4b4ac492834a
+bytes: 227161
+sha256: 2a1d5f732fda7a533c3a8c3a6a91509d91a747cf7ddefdf60e1542b3fed797c9
 pages: 1 [02 标志组合]
 totalNodes: 338
 types: {"TEXT":225,"RECTANGLE":59,"FRAME":10,"VECTOR":12,"ELLIPSE":14,"COMPONENT_SET":6,"COMPONENT":12}
@@ -11,7 +11,7 @@ PASS COMPONENT = 12（实际 12）
 PASS 组件集名称 A–F 齐全
 PASS 标志组合/A 含 背景=浅底 / 背景=深底 2 个变体
 PASS 标志组合/A 两个变体各含 1 个 VECTOR「图形/环」
-INFO 标志组合/A xy=80,950 size=1312x288 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
+INFO 标志组合/A xy=81,950 size=1312x288 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
 PASS 标志组合/B 含 背景=浅底 / 背景=深底 2 个变体
 PASS 标志组合/B 两个变体各含 1 个 VECTOR「图形/环」
 INFO 标志组合/B xy=1440,950 size=832x444 variants=背景=浅底[10 子节点, TEXT 7] ; 背景=深底[10 子节点, TEXT 7]
@@ -45,10 +45,10 @@ VECTOR page/标志组合/F/背景=浅底/图形/环
 VECTOR page/标志组合/F/背景=深底/图形/环
 PASS 组合说明 A–F 共 6 条
 PASS 6 个组件集包围盒互不重叠
-PASS 两列排版：左列 3 个（x=80）/ 右列 3 个（x=1440）
-PASS 组合说明在对应组件集下方 16 px 同列对齐
+FAIL 两列排版：左列 3 个（x=80）/ 右列 3 个（x=1440）
+FAIL 组合说明在对应组件集下方 16 px 同列对齐
 PASS eval 几何读取 6 组件集 + 6 说明
-SET 标志组合/A x=80 y=950 w=1312 h=288
+SET 标志组合/A x=81 y=950 w=1312 h=288
 SET 标志组合/B x=1440 y=950 w=832 h=444
 SET 标志组合/C x=80 y=1460 w=736 h=288
 SET 标志组合/D x=1440 y=1460 w=832 h=156
@@ -61,6 +61,5 @@ NOTE 组合说明/D x=1440 y=1632 w=720 h=26
 NOTE 组合说明/E x=80 y=2118 w=720 h=26
 NOTE 组合说明/F x=1440 y=2118 w=720 h=26
 ---- fig check ----
-PASS 25 / FAIL 0
-ALL FIG CHECKS PASSED
-EXIT=0
+PASS 23 / FAIL 2
+EXIT=1
